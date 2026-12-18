@@ -1,20 +1,20 @@
 {
   "symbol": "沪铜连续 (CU0) — 上期所结算价",
-  "price": 92120,
+  "price": 93120,
   "unit": "元/吨",
-  "date": "2026-12-17",
-  "updated_at": "2026-12-18 15:28:41",
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18 22:29:34",
   "source": "akshare_sina_futures",
   "detail": {
-    "open": 91300.0,
-    "high": 93190.0,
-    "low": 90950.0,
-    "close": 93100.0,
-    "settle": 92120.0,
-    "volume": 108688,
-    "hold": 165374
+    "open": 93020.0,
+    "high": 93860.0,
+    "low": 92620.0,
+    "close": 92900.0,
+    "settle": 93120.0,
+    "volume": 77643,
+    "hold": 154630
   },
-  "change": 1420,
-  "change_rate": 1.57,
+  "change": 1000,
+  "change_rate": 1.09,
   "trend": "up"
 }
